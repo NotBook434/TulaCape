@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "${mod_id}",
+  "version": "${version}",
+  "name": "${mod_name}",
+  "description": "Custom cape mod for the tulagrande clan (original idea by MrBeax31).",
+  "authors": [
+    "Book434"
+  ],
+  "contributors": [
+    "MrBeax31"
+  ],
+  "contact": {
+    "homepage": "https://github.com/NotBook434/TulaCape",
+    "sources": "https://github.com/NotBook434/TulaCape"
+  },
+  "license": "MIT",
+  "icon": "assets/tulacape/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.book434.tulacape.TulaCapeClient"
+    ]
+  },
+  "mixins": [
+    "tulacape.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "${mc_compat}",
+    "java": ">=${java_version}"
+  }
+}
